@@ -1,0 +1,3 @@
+# RAGDemo
+
+To practice RAG development and explore more AI stuff. Just stay tuned...
